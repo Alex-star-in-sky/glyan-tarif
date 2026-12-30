@@ -1,5 +1,0 @@
-:HL["/glyan-tarif/_next/static/chunks/3rnlitbqofewr.css","style"]
-:HL["/glyan-tarif/_next/static/media/01d917b2efda642a-s.p.0y1w0k24nk0rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/glyan-tarif/_next/static/media/c50b0495a1ff0f08-s.p.2sla2yow9-9p_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"eRCDGZ848UD9TXmnezIG-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
